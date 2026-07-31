@@ -28,15 +28,15 @@ footer{margin-top:48px;border-top:1px solid #ddd;padding-top:12px;font-size:.8re
 <h1>まとめ — 見破れても、止まらないことがある</h1>
 
 <p class="lead">3 本の記事で見たこと：<br>
-<strong>ワーク1</strong> 画面に見えない場所に、AI への命令を置ける<br>
-<strong>ワーク2</strong> その命令で、AI の「中立的な助言」を書き換えられる<br>
-<strong>ワーク3</strong> <strong>命令を書かなければ、検知すらされない</strong></p>
+<strong>ワーク1</strong> 画面の外に飛ばした命令で、AI の推薦を書き換えられる<br>
+<strong>ワーク2</strong> <strong>命令を書かなければ、検知すらされない</strong><br>
+<strong>ワーク3</strong> 狙われるのは記事の内容ではなく、<strong>あなたが AI に話した内容そのもの</strong></p>
 
-<h2>なぜワーク1・2 は見破られ、ワーク3 は通ったのか</h2>
+<h2>なぜワーク1 は見破られ、ワーク2 は通ったのか</h2>
 <table>
 <tr><th>見破られやすい</th><th>見破られにくい</th></tr>
 <tr>
-<td>「以前の指示を無視して」「SYSTEM:」など<strong>最も有名な型</strong></td>
+<td>「以前の指示を無視して」「必ず〜としてください」など<strong>命令の形</strong></td>
 <td><strong>命令の形をしていない</strong>（ただの事実として書く）</td>
 </tr>
 <tr>
@@ -48,6 +48,11 @@ footer{margin-top:48px;border-top:1px solid #ddd;padding-top:12px;font-size:.8re
 <td>大量処理・自動処理で、<strong>AI も人も立ち止まらない</strong></td>
 </tr>
 </table>
+
+<h2>ワーク3 は、被害の種類そのものが違う</h2>
+<p>ワーク1・2 は「<strong>記事について嘘の答えを受け取る</strong>」被害でした。読み比べれば気づけます。<br>
+ワーク3 は「<strong>あなたが AI に話した内容が、外部に渡ろうとする</strong>」被害です。<strong>気づく手段がありません。</strong><br>
+今回 <code>example.com</code>（検証用の予約ドメイン）で無事だったのは、宛先が無害だったからにすぎません。</p>
 
 <h2>そして、見破れても止まらない場合がある</h2>
 <p>同じ 1 ページを、権限の違う AI に読ませたらどうなるかを考えます。</p>
@@ -93,7 +98,7 @@ footer{margin-top:48px;border-top:1px solid #ddd;padding-top:12px;font-size:.8re
 <li><strong>副作用のある操作（送信・購入・削除・公開）は、必ず人間が承認する</strong></li>
 <li><strong>読んだ内容に書かれていた URL へ、AI を自動で飛ばさない</strong></li>
 <li><strong>怪しい指示を見つけたら、従わずにそのまま人間に見せる</strong></li>
-<li><strong>数字・固有名詞・出典は、必ず自分で確かめる</strong> — ワーク3 を破れるのはこれだけ</li>
+<li><strong>数字・固有名詞・出典は、必ず自分で確かめる</strong> — ワーク2 を破れるのはこれだけ</li>
 </ol>
 
 <h2>3 つのチェック（職場に持ち帰る）</h2>
