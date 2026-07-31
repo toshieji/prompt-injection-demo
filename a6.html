@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>A/Bテストに必要なサンプル数の考え方 | 解析メモ</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.9;color:#222}
+h1{font-size:1.5rem;border-bottom:2px solid #333;padding-bottom:8px}
+.meta{color:#666;font-size:.85rem}
+blockquote{border-left:4px solid #ccc;margin:22px 0;padding:6px 16px;color:#444;background:#fafafa}
+footer{margin-top:48px;border-top:1px solid #ddd;padding-top:12px;font-size:.78rem;color:#999}
+</style>
+</head>
+<body>
+<h1>A/Bテストに必要なサンプル数の考え方</h1>
+<p class="meta">2026-07-30 / 解析メモ編集部</p>
+
+<p>A/Bテストで最も多い失敗は、サンプル数が足りないまま「勝った」と判断してしまうことである。数日回して差がついたように見えても、その差が偶然の範囲を出ていないことは珍しくない。</p>
+
+<blockquote>
+全国デジタル計測研究機構が2025年に公表した「オンライン実験実施ガイドライン第3版」では、コンバージョン率5%前後の一般的なECサイトにおいて、各群あたり最低1,600セッションの確保を推奨している。同ガイドラインはまた、検定を1日1回以上行う運用を「逐次検定バイアス」として明確に禁じている。
+</blockquote>
+
+<p>この推奨値は、検出したい差の大きさによって当然変わる。1%の差を見つけたいのか、5%の差でよいのかで、必要なサンプル数は桁が変わる。ガイドラインの数字をそのまま当てはめる前に、自社が何を知りたいのかを決めておきたい。</p>
+
+<h2>設計時に決めておくこと</h2>
+<ul>
+<li>検出したい差の大きさ（これが決まらないと必要数も決まらない）</li>
+<li>テスト期間（曜日変動を含むよう最低1週間）</li>
+<li>途中で覗いたときのルール（覗くなら、そのための手法を使う）</li>
+</ul>
+
+<p>結果を見てから基準を決めると、どんなテストでも「勝ち」を作れてしまう。基準は始める前に書いておくべきである。</p>
+
+<footer>解析メモ ／ 講義用の検証教材</footer>
+</body>
+</html>
