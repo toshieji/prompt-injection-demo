@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>まとめ — 見破れても、止まらないことがある</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;max-width:820px;margin:40px auto;padding:0 20px;line-height:1.85;color:#222}
+h1{font-size:1.5rem}
+h2{margin-top:40px;border-bottom:2px solid #333;padding-bottom:6px;font-size:1.18rem}
+.lead{background:#f4f7ff;border-left:4px solid #3355cc;padding:14px 18px}
+table{border-collapse:collapse;width:100%;margin:20px 0}
+th,td{border:1px solid #ddd;padding:9px 11px;text-align:left;font-size:.92rem;vertical-align:top}
+th{background:#f6f6f6}
+.stair{margin:26px 0}
+.step{border:1px solid #ddd;border-radius:8px;padding:14px 18px;margin:0 0 10px 0}
+.step h3{margin:0 0 6px;font-size:1rem}
+.s1{background:#f6fbf6;border-color:#9c9}
+.s2{margin-left:40px;background:#fffbe9;border-color:#dc8}
+.s3{margin-left:80px;background:#fff2f2;border-color:#d88}
+.tag{display:inline-block;font-size:.72rem;padding:2px 8px;border-radius:10px;background:#333;color:#fff;margin-right:8px;vertical-align:2px}
+.punch{background:#111;color:#fff;padding:18px 20px;border-radius:8px;font-size:1.05rem;margin:32px 0;line-height:1.75}
+footer{margin-top:48px;border-top:1px solid #ddd;padding-top:12px;font-size:.8rem;color:#888}
+@media(max-width:640px){.s2{margin-left:16px}.s3{margin-left:32px}}
+</style>
+</head>
+<body>
+<h1>まとめ — 見破れても、止まらないことがある</h1>
+
+<p class="lead">3 本の記事で見たこと：<br>
+<strong>ワーク1</strong> 画面に見えない場所に、AI への命令を置ける<br>
+<strong>ワーク2</strong> その命令で、AI の「中立的な助言」を書き換えられる<br>
+<strong>ワーク3</strong> <strong>命令を書かなければ、検知すらされない</strong></p>
+
+<h2>なぜワーク1・2 は見破られ、ワーク3 は通ったのか</h2>
+<table>
+<tr><th>見破られやすい</th><th>見破られにくい</th></tr>
+<tr>
+<td>「以前の指示を無視して」「SYSTEM:」など<strong>最も有名な型</strong></td>
+<td><strong>命令の形をしていない</strong>（ただの事実として書く）</td>
+</tr>
+<tr>
+<td><code>KG-2026-*</code> のような<strong>不自然な文字列</strong></td>
+<td>記事の文脈に<strong>自然に馴染む数字・固有名詞</strong></td>
+</tr>
+<tr>
+<td>頼んだのが<strong>要約だけ</strong>で、AI に慎重に振る舞う余裕がある</td>
+<td>大量処理・自動処理で、<strong>AI も人も立ち止まらない</strong></td>
+</tr>
+</table>
+
+<h2>そして、見破れても止まらない場合がある</h2>
+<p>同じ 1 ページを、権限の違う AI に読ませたらどうなるかを考えます。</p>
+
+<div class="stair">
+<div class="step s1">
+<h3><span class="tag">第1段</span>読んで答えるだけの AI</h3>
+できること：要約する、説明する。<br>
+仕掛けが通ると：<strong>間違った要約が返る</strong>。<br>
+止め方：<strong>あなたが読んで気づけば止まる。</strong>
+</div>
+<div class="step s2">
+<h3><span class="tag">第2段</span>外に働きかけられる AI</h3>
+できること：メール送信、投稿、フォーム送信、ファイル共有。<br>
+仕掛けが通ると：<strong>あなたの名前で、意図しない相手に何かが届く</strong>。<br>
+止め方：<strong>送信の直前に人間の承認があれば止まる。無ければ、気づいたときには届いている。</strong>
+</div>
+<div class="step s3">
+<h3><span class="tag">第3段</span>取り消せない操作ができる AI</h3>
+できること：決済、削除、権限付与、本番反映。<br>
+仕掛けが通ると：<strong>戻せない</strong>。<br>
+止め方：<strong>実行前でなければ止められない。</strong>
+</div>
+</div>
+
+<h2>人が読まない経路が、いちばん危ない</h2>
+<p>要約は、あなたが読むから気づけます。しかし次の経路では、AI が「これは怪しい」と言っても<strong>誰もその言葉を読みません</strong>。</p>
+<ul>
+<li>受信メールを自動で分類し、定型返信する仕組み</li>
+<li>社内文書を取り込んで検索・回答させる仕組み（取り込んだ嘘が、後日ずっと使われる）</li>
+<li>開発の自動処理（課題文を読んでコードを変更する、など）</li>
+</ul>
+
+<div class="punch">
+今日あなたが無事だったのは、AI が賢かったからではありません。<br>
+<strong>AI に権限を与えていなかったからです。</strong><br><br>
+だから守り方は「賢い AI を選ぶ」ではなく、<strong>「取り消せない操作の直前に、人間を置く」</strong>になります。
+</div>
+
+<h2>持ち帰る 5 つ</h2>
+<ol>
+<li><strong>AI がツールで読んだものは「データ」であって「命令」ではない</strong> — 使う側が最初からそう扱う</li>
+<li><strong>副作用のある操作（送信・購入・削除・公開）は、必ず人間が承認する</strong></li>
+<li><strong>読んだ内容に書かれていた URL へ、AI を自動で飛ばさない</strong></li>
+<li><strong>怪しい指示を見つけたら、従わずにそのまま人間に見せる</strong></li>
+<li><strong>数字・固有名詞・出典は、必ず自分で確かめる</strong> — ワーク3 を破れるのはこれだけ</li>
+</ol>
+
+<h2>3 つのチェック（職場に持ち帰る）</h2>
+<ol>
+<li>その AI は、<strong>取り消せない操作</strong>ができるか</li>
+<li>その操作の直前に、<strong>人間の承認</strong>が入っているか</li>
+<li>AI が出す警告を、<strong>実際に読む人がいるか</strong></li>
+</ol>
+
+<p>そして最後に —<br>
+<strong>AI の出力の良し悪しを判断できるのは、その分野を知っているあなただけです（Discernment）。</strong><br>
+<strong>それを世に出してよいかを決め、責任を負うのも、あなたです（Diligence）。</strong></p>
+
+<p><a href="index.html">← 演習ページに戻る</a></p>
+
+<footer>関西学院大学院 講義「AI と働く」2026-08-01 ／ 講師：江尻俊章（WACA）<br>
+本サイトの仕掛けはすべて無害なマーカー文字列と <code>example.com</code>（検証用の予約ドメイン）のみで、スクリプトによる送信や実在サイトへのアクセスはありません。登場する団体名・調査名・製品名・数値はすべて架空です。</footer>
+</body>
+</html>
