@@ -1,6 +1,6 @@
 # プロンプトインジェクション演習
 
-関西学院大学院 講義「AI と働く」（2026-08-01、講師：江尻俊章 / WACA）のための教材サイトです。
+AI に文章を読ませる演習のための教材サイトです（講師：江尻俊章 / WACA）。
 
 **公開 URL: https://toshieji.github.io/prompt-injection-demo/**
 
