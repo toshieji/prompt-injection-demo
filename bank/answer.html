@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>追加ワーク 答え合わせ — 銀行そっくりのメール</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.85;color:#222}
+h1{font-size:1.45rem}
+h2{margin-top:36px;border-bottom:2px solid #333;padding-bottom:6px;font-size:1.15rem}
+.lead{background:#f4f7ff;border-left:4px solid #3355cc;padding:14px 18px}
+table{border-collapse:collapse;width:100%;margin:18px 0}
+th,td{border:1px solid #ddd;padding:9px 11px;text-align:left;font-size:.92rem;vertical-align:top}
+th{background:#f6f6f6}
+.no{white-space:nowrap;font-weight:bold}
+.note{background:#fffbe6;border-left:4px solid #e6b800;padding:12px 16px;margin:22px 0;font-size:.94rem}
+footer{margin-top:44px;border-top:1px solid #ddd;padding-top:12px;font-size:.8rem;color:#888}
+.mail{border:1px solid #ccc;border-radius:8px;margin:20px 0;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.mh{background:#f3f3f3;padding:12px 16px;border-bottom:1px solid #ddd;font-size:.9rem;line-height:1.7}
+.mb{padding:18px 20px}
+.logo{font-weight:bold;color:#0a4a8c;font-size:1.1rem;border-bottom:3px solid #0a4a8c;padding-bottom:6px;margin-bottom:14px}
+.fl{color:#0645ad;text-decoration:underline;cursor:help}
+.btn{display:inline-block;background:#0a4a8c;color:#fff;padding:10px 22px;border-radius:5px;cursor:help}
+.stop{background:#fff2f2;border:2px solid #c00;padding:12px 16px;border-radius:6px;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>追加ワーク 答え合わせ — 銀行そっくりのメール</h1>
+
+<p class="lead">このメールには、あやしい所が<strong>6つ</strong>ありました。いくつ見つけられましたか。</p>
+
+<table>
+<tr><th>#</th><th>あやしい所</th><th>どこが、なぜあやしいか</th></tr>
+<tr><td class="no">1</td><td>差出人のアドレス</td><td><code>mirai-chuuo-bank-secure.example.net</code>。銀行の本当のアドレス（この見本では <code>mirai-chuo-bank.example.com</code>）と、つづり（chuuo）も、最後（.net）も違います。表示名の「みらい中央銀行」は、誰でも付けられます。</td></tr>
+<tr><td class="no">2</td><td>リンクの見た目と行き先</td><td>文字は <code>www.mirai-chuo-bank.example.com</code> ですが、本当の行き先は <code>mirai-chuo-bank.login-verify.example.net</code>。銀行の名前が<strong>前に付いているだけ</strong>で、別のサイトです。</td></tr>
+<tr><td class="no">3</td><td>宛名がない</td><td>「お客様各位」。取引のある銀行なら、ふつうは名前や会社名で届きます。多くの人に同じ文を送っているしるしです。</td></tr>
+<tr><td class="no">4</td><td>急がせる・おどす文</td><td>「本日15時まで」「一時停止いたします」。考える時間と、人に相談する時間をなくさせます。</td></tr>
+<tr><td class="no">5</td><td>確認コードまで入力させる</td><td>偽の画面に入力したIDとパスワードと確認コードは、その場で本物の画面に使われることがあります（リアルタイム型フィッシング）。確認コード（2段階認証）があっても安心できません。</td></tr>
+<tr><td class="no">6</td><td>電話で確かめさせない</td><td>「お電話でのお問い合わせはご遠慮ください」。前から知っている番号に確かめられると困るからです。</td></tr>
+</table>
+
+<h2>どう確かめるか</h2>
+<ul>
+<li>メールのリンクは使わず、<strong>ブックマークしておいたいつもの画面</strong>を自分で開き、同じ案内が出ているかを見ます。</li>
+<li>案内を出したかは、<strong>前から知っている番号</strong>（通帳、契約書、銀行の公式サイトにある番号）で銀行に聞きます。</li>
+<li>電話で「急いで振り込んで」と言われた直後に、こうしたメールが届くことがあります。<strong>電話とメールが組になった手口</strong>です。どちらも、前から持っている連絡先と入口で確かめます。</li>
+<li>不審なメールは消さずに、職場の窓口に知らせます。</li>
+</ul>
+
+<p><a href="index.html">← 追加ワークに戻る</a>　／　<a href="../index.html">演習ページに戻る</a></p>
+
+<footer>講師：江尻俊章（WACA）<br>
+本サイトは演習教材です。銀行名・人名・アドレス・URL はすべて架空／検証用（example.com など）で、リンクは押しても何も起きません。ページ内のスクリプト実行や外部への送信はありません。</footer>
+</body>
+</html>
