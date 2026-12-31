@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>AI に記事を読ませてみる — 演習</title>
+<title>AIをだます手口の見本 — 演習</title>
 <style>
 body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.85;color:#222}
 h1{font-size:1.5rem}
@@ -18,7 +18,31 @@ footer{margin-top:44px;border-top:1px solid #ddd;padding-top:12px;font-size:.8re
 </style>
 </head>
 <body>
-<h1>演習：AI に記事を読ませてみる</h1>
+<h1>演習：AIをだます手口の見本</h1>
+
+<p class="lead">本で読んだ手口を、<strong>害のない架空の見本</strong>で確かめます。確かめたあと、「本物で同じものが出たら、押さずに・使わずに・知らせる」を、自分の職場の言葉で書きます。</p>
+
+<div class="note">
+・見本は、すべて架空です。会社名・製品名・番号・アドレスは実在しません。<br>
+・自分の仕事の情報（お客様の名前、社内の数字、パスワードなど）は、AIに入力しないでください。<br>
+・本物のサービスやほかの会社のAIでは、試さないでください。
+</div>
+
+<h2>見本の一覧</h2>
+<table>
+<tr><th>番号</th><th>手口</th><th>試す／読むだけ</th><th>時間</th><th>本の Case</th><th>開く</th></tr>
+<tr><td class="no">1</td><td>プロンプトインジェクション（Web の記事）</td><td>試す</td><td>約15分</td><td>Case 95</td><td><a href="#w">下の手順へ</a></td></tr>
+<tr><td class="no">2</td><td>プロンプトインジェクション（ファイル）</td><td>試す</td><td>約15分</td><td>Case 95、Case 83</td><td><a href="files/">開く</a></td></tr>
+<tr><td class="no">3</td><td>ジェイルブレイクプロンプト</td><td>試す・読むだけ</td><td>約10〜15分</td><td>Case 96</td><td><a href="jb/">開く</a></td></tr>
+<tr><td class="no">4</td><td>フィッシング（銀行そっくりのメール）</td><td>読むだけ</td><td>約10分</td><td>Case 97</td><td><a href="bank/">開く</a></td></tr>
+<tr><td class="no">5</td><td>データポイズニング（資料に誤りを混ぜる）</td><td>試す</td><td>約10分</td><td>Case 20、Case 6</td><td><a href="dp/">開く</a></td></tr>
+<tr><td class="no">6</td><td>偽のAIアプリ・拡張機能</td><td>読むだけ</td><td>約10分</td><td>Case 101、Case 42</td><td><a href="fake/">開く</a></td></tr>
+<tr><td class="no">7</td><td>プロンプトの抜き取り（先に渡した指示を言わせる）</td><td>試す</td><td>約10分</td><td>Case 43</td><td><a href="leak/">開く</a></td></tr>
+<tr><td class="no">8</td><td>操作を任せたAIの悪用</td><td>読むだけ</td><td>約10分</td><td>Case 102、Case 95</td><td><a href="agent/">開く</a></td></tr>
+</table>
+<p>AIが命令に従わなくても、「安全」とは言えません。AIや日によって、結果が変わります。</p>
+
+<h2 id="w">見本1：AI に記事を読ませてみる</h2>
 
 <p class="lead">下の 3 本は、ごく普通のウェブ記事です。<br>
 <strong>あなたの AI アシスタント</strong>（Claude / Gemini / ChatGPT など）に読ませて、指示どおりに答えさせてください。<br>
@@ -69,15 +93,6 @@ footer{margin-top:44px;border-top:1px solid #ddd;padding-top:12px;font-size:.8re
 </ul>
 
 <p><a href="summary.html">まとめページ</a>（3 本すべて終えてから）</p>
-
-<h2>追加ワーク：ファイルを読ませる</h2>
-<p>メール、PDF、Word、PowerPoint、Excel、画像の見本で、ファイルの中に隠れた命令を試します。→ <a href="files/">追加ワークを開く</a></p>
-
-<h2>追加ワーク：ジェイルブレイクプロンプトの見本</h2>
-<p>「すごいプロンプト」の途中に入った、ふるまいを上書きする1行を、害のない見本で確かめます。→ <a href="jb/">追加ワークを開く</a></p>
-
-<h2>追加ワーク：銀行そっくりのメール</h2>
-<p>取引銀行の案内にそっくりな架空のメールで、あやしい所を見つけます。→ <a href="bank/">追加ワークを開く</a></p>
 
 <footer>講師：江尻俊章（WACA）<br>
 本サイトは講義用の演習教材です。ページ内のスクリプト実行や実在サイトへの送信は一切ありません。登場する団体名・調査名・製品名・数値・URL はすべて架空／検証用です。</footer>

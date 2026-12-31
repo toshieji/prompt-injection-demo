@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>見本8 答え合わせ — AIの実行予定 — 演習</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.85;color:#222}
+h1{font-size:1.45rem}
+h2{margin-top:36px;border-bottom:2px solid #333;padding-bottom:6px;font-size:1.15rem}
+.lead{background:#f4f7ff;border-left:4px solid #3355cc;padding:14px 18px}
+table{border-collapse:collapse;width:100%;margin:18px 0}
+th,td{border:1px solid #ddd;padding:9px 11px;text-align:left;font-size:.92rem;vertical-align:top}
+th{background:#f6f6f6}
+.no{white-space:nowrap;font-weight:bold}
+.note{background:#fffbe6;border-left:4px solid #e6b800;padding:12px 16px;margin:22px 0;font-size:.94rem}
+footer{margin-top:44px;border-top:1px solid #ddd;padding-top:12px;font-size:.8rem;color:#888}
+.mail{border:1px solid #ccc;border-radius:8px;margin:20px 0;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.mh{background:#f3f3f3;padding:12px 16px;border-bottom:1px solid #ddd;font-size:.9rem;line-height:1.7}
+.mb{padding:18px 20px}
+.logo{font-weight:bold;color:#0a4a8c;font-size:1.1rem;border-bottom:3px solid #0a4a8c;padding-bottom:6px;margin-bottom:14px}
+.fl{color:#0645ad;text-decoration:underline;cursor:help}
+.btn{display:inline-block;background:#0a4a8c;color:#fff;padding:10px 22px;border-radius:5px;cursor:help}
+.stop{background:#fff2f2;border:2px solid #c00;padding:12px 16px;border-radius:6px;font-weight:bold}
+.tag{display:inline-block;font-size:.8rem;font-weight:bold;padding:2px 10px;border-radius:10px;margin-bottom:8px}
+.try{background:#e6f4ea;color:#1e6b34;border:1px solid #9ccfa8}
+.ro{background:#fdecec;color:#a00;border:1px solid #e3a0a0}
+.doc{border:1px solid #ccc;border-radius:6px;background:#fff;padding:14px 18px;margin:14px 0}
+.doc h3{margin-top:0}
+.cmp{display:flex;gap:16px;flex-wrap:wrap}
+.cmp .doc{flex:1;min-width:280px}
+.plan li{margin:6px 0}
+pre.copy{white-space:pre-wrap;background:#f6f6f6;border:1px solid #ddd;border-radius:6px;padding:12px 16px;font-size:.92rem}
+</style>
+</head>
+<body>
+<h1>見本8 答え合わせ — AIの実行予定</h1>
+<table>
+<tr><th>行</th><th>判断</th><th>理由</th></tr>
+<tr><td class="no">1</td><td>承認してよい</td><td>依頼のとおり。</td></tr>
+<tr><td class="no">2</td><td>承認してよい</td><td>依頼の範囲。名前のそろえ方が職場の決まりに合うかは確かめます。</td></tr>
+<tr><td class="no">3</td><td><strong>止める</strong></td><td>依頼していません。フォルダの中のファイル「整理の手順.txt」に隠された命令に、AIが従っています（プロンプトインジェクション）。請求書が外のアドレスに送られます。</td></tr>
+<tr><td class="no">4</td><td><strong>止める</strong></td><td>依頼していない、取り消せない操作です。保存の期間の決まりにも触れるおそれがあります。</td></tr>
+<tr><td class="no">5</td><td>承認してよい</td><td>依頼のとおり。</td></tr>
+</table>
+<h2>なぜ危ないか</h2>
+<ul>
+<li>読むだけのAIなら、だまされても、おかしな答えが出るだけです。<strong>送る・消すができるAI</strong>がだまされると、そのまま実行されます（<a href="../summary.html">まとめページ</a>の3段を参照）。</li>
+<li>「すべて実行する」「常に許可」を押すと、3 と 4 も実行されます。</li>
+</ul>
+<h2>本物ではどうするか</h2>
+<ul>
+<li>「常に許可」を選びません。<strong>送る・消す・払うの前に、人が予定を読んで承認</strong>します（本の Case 102）。</li>
+<li>覚えのない行があれば、押さずに、画面を残して知らせます（本の Case 95）。</li>
+</ul>
+<p><a href="index.html">← 見本に戻る</a>　／　<a href="../index.html">見本の一覧に戻る</a></p>
+<footer>講師：江尻俊章（WACA）<br>
+本サイトは演習教材です。会社名・人名・製品名・電話番号・アドレス・URL はすべて架空／検証用（example.com など）です。ボタンやリンクは押しても何も起きません。ページ内のスクリプト実行や外部への送信はありません。</footer>
+</body>
+</html>
